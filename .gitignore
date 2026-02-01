@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Machine Learning
+models/*
+!models/.gitkeep
+!models/tokenizer_config.json
+!models/vocab.txt
+!models/config.json
+!models/special_tokens_map.json
+!models/qsense-column-mapper-int8.onnx
+checkpoints/
+runs/
+wandb/
+cache/
+*.pkl
+*.pth
+*.bin
+*.safetensors
+
+# Data
+data/*
+!data/sample_excel/
+!data/.gitkeep
+*.csv
+*.xlsx
+*.xls
+
+# Uploads
+uploads/
+temp/
+tmp/
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+*.cover
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Docker
+.dockerignore
+docker-compose.override.yml
+
+# OS
+Thumbs.db
+.DS_Store
+*.lnk
