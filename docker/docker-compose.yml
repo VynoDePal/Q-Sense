@@ -1,0 +1,31 @@
+version: '3.8'
+services:
+  qsense-train:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    container_name: qsense-train
+    volumes:
+      - ../training:/app/training
+      - ../models:/app/models
+      - ../data:/app/data
+      - qsense-tmp:/tmp
+      - qsense-var-tmp:/var/tmp
+    environment:
+      - MODEL_PATH=/app/models
+      - HF_HOME=/app/cache
+      - DATA_DIR=/app/data/training
+      - TMPDIR=/tmp
+      - TEMP=/tmp
+    deploy:
+      resources:
+        limits:
+          cpus: '2'
+          memory: 4G
+    profiles:
+      - training
+    command: ["python", "-m", "training.train_column_mapper", "--data-dir", "/app/data/training"]
+volumes:
+  models:
+  qsense-tmp:
+  qsense-var-tmp:
